@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+data/
+results/*
+!results/gate2/
+results/gate2/*
+!results/gate2/summary.json
+!results/gate2/analysis.txt
+outreach/
+SPEC.md
+DATASET_CHOICE.md
+REPORT_*.md
+run_gate2b_prime.py
+tests/test_gate2b_prime.py
