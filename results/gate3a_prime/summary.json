@@ -1,0 +1,1755 @@
+{
+ "seeds": {
+  "min": 600000,
+  "max": 704407,
+  "unique": true,
+  "n": 48408
+ },
+ "repeats": 200,
+ "alpha": 0.05,
+ "settings": {
+  "N_PERM": 199,
+  "N_PERM_REAL": 9999,
+  "DOSE_START": 0.015625,
+  "DOSE_CAP": 20,
+  "effect_in_dose_units": "dose where the median of the shape's own score over seeded pseudo-groupings equals the real score; log2-linear interpolation; no baseline subtraction (baselines reported)"
+ },
+ "views": [
+  {
+   "view": "aves_bio_native",
+   "encoder": "aves_bio",
+   "speed": "native",
+   "queries": [
+    {
+     "query": "emitter_within_channel",
+     "null": {
+      "permanova": {
+       "rejections": 10,
+       "median_F": 35.45889740954634
+      },
+      "permdisp": {
+       "rejections": 200,
+       "median_F": 11.269624190365555
+      }
+     },
+     "dose": [
+      {
+       "shape": "shift_random",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+       ],
+       "detections": [
+        11,
+        14,
+        7,
+        9,
+        10,
+        9,
+        11,
+        16,
+        17,
+        113,
+        192,
+        200
+       ],
+       "median_score": [
+        35.39748604152622,
+        35.43557906445356,
+        35.39579139032422,
+        35.444196348566955,
+        35.47666692525762,
+        35.475113760988016,
+        35.466185730851734,
+        35.46429885501841,
+        35.65039568792619,
+        36.107961891823365,
+        37.60811142791704,
+        43.373132809809064
+       ]
+      },
+      {
+       "shape": "shift_pc1",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5
+       ],
+       "detections": [
+        5,
+        14,
+        13,
+        18,
+        33,
+        108,
+        200
+       ],
+       "median_score": [
+        35.4271507250631,
+        35.46297286891652,
+        35.447165835387935,
+        35.49232988017368,
+        35.64779979208946,
+        36.11045533563585,
+        38.22835859759772
+       ]
+      },
+      {
+       "shape": "scale",
+       "score": "permdisp",
+       "doses": [
+        0.0
+       ],
+       "detections": [
+        200
+       ],
+       "median_score": [
+        11.23361564970006
+       ]
+      }
+     ],
+     "real": {
+      "pseudo_F": 62.4358160094229,
+      "p": 0.0001,
+      "R2": 0.14375377524067154,
+      "permdisp_F": 10.651611543764956,
+      "permdisp_p": 0.0001,
+      "baseline": {
+       "shift_random:permanova": 35.39748604152622,
+       "shift_pc1:permanova": 35.4271507250631,
+       "scale:permdisp": 11.23361564970006
+      },
+      "baseline_subtracted": false,
+      "effect_in_dose_units": {
+       "shift_random": 27.905700566485333,
+       "shift_pc1": 1.381898407100227,
+       "scale": 0.0
+      },
+      "effect_how": {
+       "shift_random": "linear in log2(dose) between bracketing doses",
+       "shift_pc1": "linear in log2(dose) between bracketing doses",
+       "scale": "real F at or below the dose-0 median"
+      },
+      "group_sizes": {
+       "min": 137,
+       "median": 305.0,
+       "max": 665
+      },
+      "groups": [
+       {
+        "label": 207,
+        "n": 179,
+        "mean_dist_to_centroid": 5.009928656721181
+       },
+       {
+        "label": 208,
+        "n": 215,
+        "mean_dist_to_centroid": 4.6387197025584825
+       },
+       {
+        "label": 210,
+        "n": 182,
+        "mean_dist_to_centroid": 4.621536213753333
+       },
+       {
+        "label": 211,
+        "n": 315,
+        "mean_dist_to_centroid": 4.457348021040627
+       },
+       {
+        "label": 215,
+        "n": 619,
+        "mean_dist_to_centroid": 5.115649559245126
+       },
+       {
+        "label": 216,
+        "n": 358,
+        "mean_dist_to_centroid": 4.982051199283921
+       },
+       {
+        "label": 220,
+        "n": 295,
+        "mean_dist_to_centroid": 4.807752400848967
+       },
+       {
+        "label": 221,
+        "n": 137,
+        "mean_dist_to_centroid": 4.537106936423105
+       },
+       {
+        "label": 230,
+        "n": 665,
+        "mean_dist_to_centroid": 5.093943415595584
+       },
+       {
+        "label": 231,
+        "n": 392,
+        "mean_dist_to_centroid": 4.634171123546422
+       }
+      ],
+      "strata": {
+       "n_strata": 4,
+       "n_single_label_strata": 0,
+       "single_label_strata_calls": 0,
+       "effective_calls": 3357
+      }
+     }
+    },
+    {
+     "query": "context_within_emitter_channel",
+     "null": {
+      "permanova": {
+       "rejections": 8,
+       "median_F": 8.175997902762088
+      },
+      "permdisp": {
+       "rejections": 58,
+       "median_F": 2.021518688693213
+      }
+     },
+     "dose": [
+      {
+       "shape": "shift_random",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0,
+        32.0,
+        64.0
+       ],
+       "detections": [
+        13,
+        13,
+        11,
+        12,
+        12,
+        9,
+        8,
+        12,
+        21,
+        50,
+        120,
+        150,
+        180,
+        200
+       ],
+       "median_score": [
+        8.17137505346901,
+        8.248691150479011,
+        8.191267997255675,
+        8.153769684775401,
+        8.186545226068297,
+        8.148841355383752,
+        8.203715697211862,
+        8.203231714811071,
+        8.294534394451414,
+        8.484255281331821,
+        9.159283972579475,
+        11.319522383556365,
+        19.03209291289931,
+        50.5190898222314
+       ]
+      },
+      {
+       "shape": "shift_pc1",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0
+       ],
+       "detections": [
+        13,
+        12,
+        5,
+        10,
+        13,
+        51,
+        130,
+        156,
+        187,
+        200
+       ],
+       "median_score": [
+        8.229316087217725,
+        8.186631089134238,
+        8.151379571437467,
+        8.233288583710584,
+        8.235769078508895,
+        8.3432057020986,
+        9.691767112074116,
+        14.275836841054847,
+        32.25520830216259,
+        109.10770671328905
+       ]
+      },
+      {
+       "shape": "scale",
+       "score": "permdisp",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+       ],
+       "detections": [
+        58,
+        67,
+        75,
+        97,
+        146,
+        163,
+        176,
+        194,
+        200
+       ],
+       "median_score": [
+        2.04485155891277,
+        2.0805146498291327,
+        2.0833433091349782,
+        2.4708132385761594,
+        3.996404309027212,
+        13.231436349831668,
+        23.066986087454666,
+        203.35651786081544,
+        655.4201317305774
+       ]
+      }
+     ],
+     "real": {
+      "pseudo_F": 19.385057718261773,
+      "p": 0.0001,
+      "R2": 0.04954344107588864,
+      "permdisp_F": 6.218043261253,
+      "permdisp_p": 0.0001,
+      "baseline": {
+       "shift_random:permanova": 8.17137505346901,
+       "shift_pc1:permanova": 8.229316087217725,
+       "scale:permdisp": 2.04485155891277
+      },
+      "baseline_subtracted": false,
+      "effect_in_dose_units": {
+       "shift_random": 32.249611129627716,
+       "shift_pc1": 1.2177105735759206,
+       "scale": 0.147682057048601
+      },
+      "effect_how": {
+       "shift_random": "linear in log2(dose) between bracketing doses",
+       "shift_pc1": "linear in log2(dose) between bracketing doses",
+       "scale": "linear in log2(dose) between bracketing doses"
+      },
+      "group_sizes": {
+       "min": 4,
+       "median": 115.5,
+       "max": 2293
+      },
+      "groups": [
+       {
+        "label": 2,
+        "n": 205,
+        "mean_dist_to_centroid": 4.896107086412293
+       },
+       {
+        "label": 3,
+        "n": 202,
+        "mean_dist_to_centroid": 5.234884864838079
+       },
+       {
+        "label": 4,
+        "n": 41,
+        "mean_dist_to_centroid": 4.898209340150319
+       },
+       {
+        "label": 5,
+        "n": 8,
+        "mean_dist_to_centroid": 4.382294595805855
+       },
+       {
+        "label": 6,
+        "n": 4,
+        "mean_dist_to_centroid": 2.892098602965709
+       },
+       {
+        "label": 7,
+        "n": 59,
+        "mean_dist_to_centroid": 4.747557152275515
+       },
+       {
+        "label": 9,
+        "n": 172,
+        "mean_dist_to_centroid": 4.698645130606892
+       },
+       {
+        "label": 10,
+        "n": 11,
+        "mean_dist_to_centroid": 4.915291190068694
+       },
+       {
+        "label": 11,
+        "n": 362,
+        "mean_dist_to_centroid": 5.182557815634322
+       },
+       {
+        "label": 12,
+        "n": 2293,
+        "mean_dist_to_centroid": 5.2376477477857115
+       }
+      ],
+      "strata": {
+       "n_strata": 20,
+       "n_single_label_strata": 0,
+       "single_label_strata_calls": 0,
+       "effective_calls": 3357
+      }
+     }
+    }
+   ]
+  },
+  {
+   "view": "aves_bio_slow3",
+   "encoder": "aves_bio",
+   "speed": "slow3",
+   "queries": [
+    {
+     "query": "emitter_within_channel",
+     "null": {
+      "permanova": {
+       "rejections": 16,
+       "median_F": 22.099884394422105
+      },
+      "permdisp": {
+       "rejections": 187,
+       "median_F": 4.191686339062914
+      }
+     },
+     "dose": [
+      {
+       "shape": "shift_random",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+       ],
+       "detections": [
+        7,
+        12,
+        8,
+        10,
+        17,
+        10,
+        7,
+        12,
+        29,
+        93,
+        185,
+        200
+       ],
+       "median_score": [
+        22.038682400604106,
+        22.088782434909348,
+        22.044144997202253,
+        22.07592208441809,
+        22.043028732325507,
+        22.091632657471504,
+        22.096813681606626,
+        22.119540847201815,
+        22.211048136599246,
+        22.698508053061833,
+        24.159697730209764,
+        30.855816789890113
+       ]
+      },
+      {
+       "shape": "shift_pc1",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0
+       ],
+       "detections": [
+        3,
+        10,
+        7,
+        17,
+        22,
+        97,
+        199,
+        200
+       ],
+       "median_score": [
+        22.003695227011615,
+        22.081147216340426,
+        22.031383724463126,
+        22.115573218714253,
+        22.255175291619643,
+        22.596606031346102,
+        24.115848108040545,
+        30.29112254424212
+       ]
+      },
+      {
+       "shape": "scale",
+       "score": "permdisp",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125
+       ],
+       "detections": [
+        187,
+        188,
+        177,
+        185,
+        200
+       ],
+       "median_score": [
+        4.25233829786089,
+        4.299627761787957,
+        4.824958456017503,
+        6.459526314896733,
+        10.22172168484886
+       ]
+      }
+     ],
+     "real": {
+      "pseudo_F": 41.782523583316404,
+      "p": 0.0001,
+      "R2": 0.10100413594841723,
+      "permdisp_F": 8.640197005981236,
+      "permdisp_p": 0.0001,
+      "baseline": {
+       "shift_random:permanova": 22.038682400604106,
+       "shift_pc1:permanova": 22.003695227011615,
+       "scale:permdisp": 4.25233829786089
+      },
+      "baseline_subtracted": false,
+      "effect_in_dose_units": {
+       "shift_random": 21.437909307902373,
+       "shift_pc1": 1.2984358412585242,
+       "scale": 0.09340393752503513
+      },
+      "effect_how": {
+       "shift_random": "linear in log2(dose) between bracketing doses",
+       "shift_pc1": "linear in log2(dose) between bracketing doses",
+       "scale": "linear in log2(dose) between bracketing doses"
+      },
+      "group_sizes": {
+       "min": 137,
+       "median": 305.0,
+       "max": 665
+      },
+      "groups": [
+       {
+        "label": 207,
+        "n": 179,
+        "mean_dist_to_centroid": 5.594270710962883
+       },
+       {
+        "label": 208,
+        "n": 215,
+        "mean_dist_to_centroid": 5.134728135930162
+       },
+       {
+        "label": 210,
+        "n": 182,
+        "mean_dist_to_centroid": 5.160643243572734
+       },
+       {
+        "label": 211,
+        "n": 315,
+        "mean_dist_to_centroid": 4.993721051995822
+       },
+       {
+        "label": 215,
+        "n": 619,
+        "mean_dist_to_centroid": 5.552744368859011
+       },
+       {
+        "label": 216,
+        "n": 358,
+        "mean_dist_to_centroid": 5.383306000331874
+       },
+       {
+        "label": 220,
+        "n": 295,
+        "mean_dist_to_centroid": 5.3084321715784455
+       },
+       {
+        "label": 221,
+        "n": 137,
+        "mean_dist_to_centroid": 5.236291615145591
+       },
+       {
+        "label": 230,
+        "n": 665,
+        "mean_dist_to_centroid": 5.010760792074651
+       },
+       {
+        "label": 231,
+        "n": 392,
+        "mean_dist_to_centroid": 5.078835701313724
+       }
+      ],
+      "strata": {
+       "n_strata": 4,
+       "n_single_label_strata": 0,
+       "single_label_strata_calls": 0,
+       "effective_calls": 3357
+      }
+     }
+    },
+    {
+     "query": "context_within_emitter_channel",
+     "null": {
+      "permanova": {
+       "rejections": 12,
+       "median_F": 9.637700580547959
+      },
+      "permdisp": {
+       "rejections": 22,
+       "median_F": 1.4770677909946923
+      }
+     },
+     "dose": [
+      {
+       "shape": "shift_random",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0,
+        32.0,
+        64.0,
+        128.0
+       ],
+       "detections": [
+        8,
+        9,
+        5,
+        6,
+        14,
+        9,
+        9,
+        6,
+        21,
+        42,
+        102,
+        137,
+        184,
+        197,
+        200
+       ],
+       "median_score": [
+        9.665022205738374,
+        9.597712865742647,
+        9.59662576555742,
+        9.655649254662801,
+        9.661176411962789,
+        9.594105013880295,
+        9.614666159376593,
+        9.701034216557371,
+        9.723861384317834,
+        9.927797326774577,
+        10.433382333839646,
+        12.292436539154572,
+        23.317750959399984,
+        61.76015414717591,
+        171.14178259540182
+       ]
+      },
+      {
+       "shape": "shift_pc1",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0
+       ],
+       "detections": [
+        10,
+        17,
+        6,
+        6,
+        19,
+        47,
+        114,
+        146,
+        185,
+        200
+       ],
+       "median_score": [
+        9.715393838008307,
+        9.609765347132612,
+        9.6079218431808,
+        9.67778212784724,
+        9.692234575148332,
+        9.827935983651416,
+        10.802509635956701,
+        14.168104398250726,
+        26.893223611285748,
+        46.90425497909139
+       ]
+      },
+      {
+       "shape": "scale",
+       "score": "permdisp",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+       ],
+       "detections": [
+        20,
+        24,
+        42,
+        84,
+        135,
+        155,
+        176,
+        192,
+        200
+       ],
+       "median_score": [
+        1.5859746962683148,
+        1.6568125017617996,
+        1.8708579222390367,
+        2.2837105773098094,
+        4.682289330267304,
+        13.12619118030021,
+        27.402089040805336,
+        107.39535969183896,
+        740.0377274779028
+       ]
+      }
+     ],
+     "real": {
+      "pseudo_F": 20.745963076464655,
+      "p": 0.0001,
+      "R2": 0.05283780329896771,
+      "permdisp_F": 7.559159096511948,
+      "permdisp_p": 0.0001,
+      "baseline": {
+       "shift_random:permanova": 9.665022205738374,
+       "shift_pc1:permanova": 9.715393838008307,
+       "scale:permdisp": 1.5859746962683148
+      },
+      "baseline_subtracted": false,
+      "effect_in_dose_units": {
+       "shift_random": 27.22269343423408,
+       "shift_pc1": 1.4308963968716113,
+       "scale": 0.1582967825831026
+      },
+      "effect_how": {
+       "shift_random": "linear in log2(dose) between bracketing doses",
+       "shift_pc1": "linear in log2(dose) between bracketing doses",
+       "scale": "linear in log2(dose) between bracketing doses"
+      },
+      "group_sizes": {
+       "min": 4,
+       "median": 115.5,
+       "max": 2293
+      },
+      "groups": [
+       {
+        "label": 2,
+        "n": 205,
+        "mean_dist_to_centroid": 5.2661282616861795
+       },
+       {
+        "label": 3,
+        "n": 202,
+        "mean_dist_to_centroid": 5.531020272196341
+       },
+       {
+        "label": 4,
+        "n": 41,
+        "mean_dist_to_centroid": 5.0143423448017
+       },
+       {
+        "label": 5,
+        "n": 8,
+        "mean_dist_to_centroid": 4.599599019214144
+       },
+       {
+        "label": 6,
+        "n": 4,
+        "mean_dist_to_centroid": 3.797197420108328
+       },
+       {
+        "label": 7,
+        "n": 59,
+        "mean_dist_to_centroid": 5.31896669674649
+       },
+       {
+        "label": 9,
+        "n": 172,
+        "mean_dist_to_centroid": 4.7068925305854385
+       },
+       {
+        "label": 10,
+        "n": 11,
+        "mean_dist_to_centroid": 4.935502568586113
+       },
+       {
+        "label": 11,
+        "n": 362,
+        "mean_dist_to_centroid": 5.339649130317529
+       },
+       {
+        "label": 12,
+        "n": 2293,
+        "mean_dist_to_centroid": 5.480971641621844
+       }
+      ],
+      "strata": {
+       "n_strata": 20,
+       "n_single_label_strata": 0,
+       "single_label_strata_calls": 0,
+       "effective_calls": 3357
+      }
+     }
+    }
+   ]
+  },
+  {
+   "view": "hubert_base_native",
+   "encoder": "hubert_base",
+   "speed": "native",
+   "queries": [
+    {
+     "query": "emitter_within_channel",
+     "null": {
+      "permanova": {
+       "rejections": 14,
+       "median_F": 14.107311066729531
+      },
+      "permdisp": {
+       "rejections": 200,
+       "median_F": 20.747962508123127
+      }
+     },
+     "dose": [
+      {
+       "shape": "shift_random",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+       ],
+       "detections": [
+        7,
+        10,
+        15,
+        14,
+        7,
+        17,
+        7,
+        15,
+        26,
+        71,
+        187,
+        200
+       ],
+       "median_score": [
+        14.139497583728627,
+        14.094818122721936,
+        14.078432978962546,
+        14.085573610832455,
+        14.049401550396063,
+        14.06959943760871,
+        14.139624303245174,
+        14.147403538397567,
+        14.310077267910408,
+        14.594129843356711,
+        16.361656181741598,
+        22.971012769448226
+       ]
+      },
+      {
+       "shape": "shift_pc1",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0
+       ],
+       "detections": [
+        12,
+        12,
+        13,
+        12,
+        45,
+        107,
+        191,
+        200
+       ],
+       "median_score": [
+        14.105614482161894,
+        14.109916066588616,
+        14.0965728301272,
+        14.126199761981127,
+        14.253925544026155,
+        14.60428516243173,
+        16.61318547590908,
+        25.683354674052524
+       ]
+      },
+      {
+       "shape": "scale",
+       "score": "permdisp",
+       "doses": [
+        0.0
+       ],
+       "detections": [
+        200
+       ],
+       "median_score": [
+        20.64029326486784
+       ]
+      }
+     ],
+     "real": {
+      "pseudo_F": 39.82503863059748,
+      "p": 0.0001,
+      "R2": 0.09672987958055553,
+      "permdisp_F": 31.357916124474837,
+      "permdisp_p": 0.0001,
+      "baseline": {
+       "shift_random:permanova": 14.139497583728627,
+       "shift_pc1:permanova": 14.105614482161894,
+       "scale:permdisp": 20.64029326486784
+      },
+      "baseline_subtracted": false,
+      "effect_in_dose_units": {
+       "shift_random": 26.63128192862196,
+       "shift_pc1": 1.2876149745590897,
+       "scale": 0.21394057192532437
+      },
+      "effect_how": {
+       "shift_random": "linear in log2(dose) between bracketing doses",
+       "shift_pc1": "linear in log2(dose) between bracketing doses",
+       "scale": "linear in log2(dose) between bracketing doses"
+      },
+      "group_sizes": {
+       "min": 137,
+       "median": 305.0,
+       "max": 665
+      },
+      "groups": [
+       {
+        "label": 207,
+        "n": 179,
+        "mean_dist_to_centroid": 2.347586283082088
+       },
+       {
+        "label": 208,
+        "n": 215,
+        "mean_dist_to_centroid": 2.164594851709257
+       },
+       {
+        "label": 210,
+        "n": 182,
+        "mean_dist_to_centroid": 2.3180900715844377
+       },
+       {
+        "label": 211,
+        "n": 315,
+        "mean_dist_to_centroid": 2.010545515144637
+       },
+       {
+        "label": 215,
+        "n": 619,
+        "mean_dist_to_centroid": 2.65412075132457
+       },
+       {
+        "label": 216,
+        "n": 358,
+        "mean_dist_to_centroid": 2.4139769346282245
+       },
+       {
+        "label": 220,
+        "n": 295,
+        "mean_dist_to_centroid": 2.333635001710001
+       },
+       {
+        "label": 221,
+        "n": 137,
+        "mean_dist_to_centroid": 2.0846950513539575
+       },
+       {
+        "label": 230,
+        "n": 665,
+        "mean_dist_to_centroid": 2.7832471933110177
+       },
+       {
+        "label": 231,
+        "n": 392,
+        "mean_dist_to_centroid": 2.3848641308097056
+       }
+      ],
+      "strata": {
+       "n_strata": 4,
+       "n_single_label_strata": 0,
+       "single_label_strata_calls": 0,
+       "effective_calls": 3357
+      }
+     }
+    },
+    {
+     "query": "context_within_emitter_channel",
+     "null": {
+      "permanova": {
+       "rejections": 10,
+       "median_F": 4.828823465580402
+      },
+      "permdisp": {
+       "rejections": 142,
+       "median_F": 2.8728716908853933
+      }
+     },
+     "dose": [
+      {
+       "shape": "shift_random",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0,
+        32.0,
+        64.0
+       ],
+       "detections": [
+        12,
+        5,
+        4,
+        11,
+        6,
+        9,
+        9,
+        16,
+        13,
+        63,
+        107,
+        138,
+        179,
+        200
+       ],
+       "median_score": [
+        4.783544199111145,
+        4.812350239823661,
+        4.789866119629073,
+        4.766722071592341,
+        4.792535398188475,
+        4.771498250915277,
+        4.761489013182452,
+        4.850813527291756,
+        4.849002160973705,
+        5.209686441297841,
+        5.6096600936811445,
+        7.277740225007454,
+        14.343490280650125,
+        39.3789081087348
+       ]
+      },
+      {
+       "shape": "shift_pc1",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0
+       ],
+       "detections": [
+        16,
+        9,
+        9,
+        16,
+        21,
+        38,
+        101,
+        162,
+        189,
+        200
+       ],
+       "median_score": [
+        4.764601684366605,
+        4.83087455469877,
+        4.824820175033375,
+        4.830119201610727,
+        4.794833188293111,
+        4.835363230967759,
+        5.337265813923519,
+        8.64296248486184,
+        29.501581299032527,
+        45.836639362471956
+       ]
+      },
+      {
+       "shape": "scale",
+       "score": "permdisp",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0
+       ],
+       "detections": [
+        133,
+        140,
+        146,
+        153,
+        169,
+        177,
+        194,
+        199,
+        200
+       ],
+       "median_score": [
+        2.927832130388148,
+        2.823372115375963,
+        2.995784646087138,
+        3.3072783490638606,
+        3.9460975811749486,
+        6.715516884429462,
+        15.26970009906438,
+        119.62897247148317,
+        405.67674250298495
+       ]
+      }
+     ],
+     "real": {
+      "pseudo_F": 15.580131267579622,
+      "p": 0.0001,
+      "R2": 0.04021000507676206,
+      "permdisp_F": 8.275724719102561,
+      "permdisp_p": 0.0001,
+      "baseline": {
+       "shift_random:permanova": 4.783544199111145,
+       "shift_pc1:permanova": 4.764601684366605,
+       "scale:permdisp": 2.927832130388148
+      },
+      "baseline_subtracted": false,
+      "effect_in_dose_units": {
+       "shift_random": 33.11460306353355,
+       "shift_pc1": 1.2592637182925908,
+       "scale": 0.28369078830649685
+      },
+      "effect_how": {
+       "shift_random": "linear in log2(dose) between bracketing doses",
+       "shift_pc1": "linear in log2(dose) between bracketing doses",
+       "scale": "linear in log2(dose) between bracketing doses"
+      },
+      "group_sizes": {
+       "min": 4,
+       "median": 115.5,
+       "max": 2293
+      },
+      "groups": [
+       {
+        "label": 2,
+        "n": 205,
+        "mean_dist_to_centroid": 2.4413526364027884
+       },
+       {
+        "label": 3,
+        "n": 202,
+        "mean_dist_to_centroid": 2.328446257646302
+       },
+       {
+        "label": 4,
+        "n": 41,
+        "mean_dist_to_centroid": 2.9645804926584796
+       },
+       {
+        "label": 5,
+        "n": 8,
+        "mean_dist_to_centroid": 1.937313743408869
+       },
+       {
+        "label": 6,
+        "n": 4,
+        "mean_dist_to_centroid": 1.4498838345420761
+       },
+       {
+        "label": 7,
+        "n": 59,
+        "mean_dist_to_centroid": 2.116946646542787
+       },
+       {
+        "label": 9,
+        "n": 172,
+        "mean_dist_to_centroid": 2.6626383273272425
+       },
+       {
+        "label": 10,
+        "n": 11,
+        "mean_dist_to_centroid": 2.7678346823469027
+       },
+       {
+        "label": 11,
+        "n": 362,
+        "mean_dist_to_centroid": 2.35195338669821
+       },
+       {
+        "label": 12,
+        "n": 2293,
+        "mean_dist_to_centroid": 2.584146404094062
+       }
+      ],
+      "strata": {
+       "n_strata": 20,
+       "n_single_label_strata": 0,
+       "single_label_strata_calls": 0,
+       "effective_calls": 3357
+      }
+     }
+    }
+   ]
+  },
+  {
+   "view": "hubert_base_slow3",
+   "encoder": "hubert_base",
+   "speed": "slow3",
+   "queries": [
+    {
+     "query": "emitter_within_channel",
+     "null": {
+      "permanova": {
+       "rejections": 18,
+       "median_F": 33.29026209251159
+      },
+      "permdisp": {
+       "rejections": 200,
+       "median_F": 10.23399906035253
+      }
+     },
+     "dose": [
+      {
+       "shape": "shift_random",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+       ],
+       "detections": [
+        14,
+        6,
+        7,
+        11,
+        10,
+        11,
+        10,
+        12,
+        22,
+        94,
+        182,
+        200
+       ],
+       "median_score": [
+        33.28350134184877,
+        33.24970765564952,
+        33.23376390957756,
+        33.32251139204216,
+        33.311951315781144,
+        33.25457330045402,
+        33.26604977257584,
+        33.29993941567487,
+        33.44238879256716,
+        33.88619118906031,
+        35.33777418398545,
+        41.64539070560632
+       ]
+      },
+      {
+       "shape": "shift_pc1",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0
+       ],
+       "detections": [
+        4,
+        10,
+        14,
+        15,
+        34,
+        121,
+        196,
+        200
+       ],
+       "median_score": [
+        33.248394118509204,
+        33.31255458245478,
+        33.30299052676867,
+        33.31717257559558,
+        33.38597228581676,
+        34.03297537726263,
+        36.39217883432636,
+        46.88212251124895
+       ]
+      },
+      {
+       "shape": "scale",
+       "score": "permdisp",
+       "doses": [
+        0.0
+       ],
+       "detections": [
+        200
+       ],
+       "median_score": [
+        10.06091821616168
+       ]
+      }
+     ],
+     "real": {
+      "pseudo_F": 64.48544572885915,
+      "p": 0.0001,
+      "R2": 0.14777552347423603,
+      "permdisp_F": 8.826769426430632,
+      "permdisp_p": 0.0001,
+      "baseline": {
+       "shift_random:permanova": 33.28350134184877,
+       "shift_pc1:permanova": 33.248394118509204,
+       "scale:permdisp": 10.06091821616168
+      },
+      "baseline_subtracted": false,
+      "effect_in_dose_units": {
+       "shift_random": 30.93213526262156,
+       "shift_pc1": 1.3317915549912605,
+       "scale": 0.0
+      },
+      "effect_how": {
+       "shift_random": "linear in log2(dose) between bracketing doses",
+       "shift_pc1": "linear in log2(dose) between bracketing doses",
+       "scale": "real F at or below the dose-0 median"
+      },
+      "group_sizes": {
+       "min": 137,
+       "median": 305.0,
+       "max": 665
+      },
+      "groups": [
+       {
+        "label": 207,
+        "n": 179,
+        "mean_dist_to_centroid": 2.8447743373593175
+       },
+       {
+        "label": 208,
+        "n": 215,
+        "mean_dist_to_centroid": 2.715867346705076
+       },
+       {
+        "label": 210,
+        "n": 182,
+        "mean_dist_to_centroid": 2.7580418894095917
+       },
+       {
+        "label": 211,
+        "n": 315,
+        "mean_dist_to_centroid": 2.7148966179190905
+       },
+       {
+        "label": 215,
+        "n": 619,
+        "mean_dist_to_centroid": 3.0737030548851374
+       },
+       {
+        "label": 216,
+        "n": 358,
+        "mean_dist_to_centroid": 2.9678611346417374
+       },
+       {
+        "label": 220,
+        "n": 295,
+        "mean_dist_to_centroid": 2.868389353122777
+       },
+       {
+        "label": 221,
+        "n": 137,
+        "mean_dist_to_centroid": 2.652260556377204
+       },
+       {
+        "label": 230,
+        "n": 665,
+        "mean_dist_to_centroid": 2.9951241954521937
+       },
+       {
+        "label": 231,
+        "n": 392,
+        "mean_dist_to_centroid": 2.776522048298809
+       }
+      ],
+      "strata": {
+       "n_strata": 4,
+       "n_single_label_strata": 0,
+       "single_label_strata_calls": 0,
+       "effective_calls": 3357
+      }
+     }
+    },
+    {
+     "query": "context_within_emitter_channel",
+     "null": {
+      "permanova": {
+       "rejections": 10,
+       "median_F": 6.052205141678202
+      },
+      "permdisp": {
+       "rejections": 190,
+       "median_F": 4.632051505579819
+      }
+     },
+     "dose": [
+      {
+       "shape": "shift_random",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0,
+        32.0,
+        64.0,
+        128.0
+       ],
+       "detections": [
+        7,
+        12,
+        8,
+        8,
+        12,
+        10,
+        6,
+        16,
+        21,
+        53,
+        107,
+        145,
+        181,
+        199,
+        200
+       ],
+       "median_score": [
+        6.0654228907208,
+        6.067702541151463,
+        6.061789158436209,
+        6.11732750242823,
+        6.074973597644027,
+        6.0342342442481485,
+        6.012244693095985,
+        6.103715363860852,
+        6.148819216315978,
+        6.38426746178816,
+        6.849457599000312,
+        8.500574977584789,
+        17.11830341707742,
+        47.73827323400577,
+        171.06382863052445
+       ]
+      },
+      {
+       "shape": "shift_pc1",
+       "score": "permanova",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0
+       ],
+       "detections": [
+        16,
+        13,
+        14,
+        9,
+        22,
+        52,
+        112,
+        154,
+        186,
+        200
+       ],
+       "median_score": [
+        6.100174741122777,
+        6.072936286377756,
+        6.075823070697243,
+        6.136691741508522,
+        6.135367015358991,
+        6.236877929921061,
+        6.79273355581729,
+        10.443445774681258,
+        34.25640571100556,
+        47.463918174601304
+       ]
+      },
+      {
+       "shape": "scale",
+       "score": "permdisp",
+       "doses": [
+        0.0,
+        0.015625,
+        0.03125,
+        0.0625,
+        0.125,
+        0.25,
+        0.5,
+        1.0
+       ],
+       "detections": [
+        187,
+        188,
+        191,
+        187,
+        199,
+        197,
+        199,
+        200
+       ],
+       "median_score": [
+        4.856591551180471,
+        4.699728579705138,
+        4.695948217669718,
+        4.861207597421243,
+        5.6903444955356015,
+        10.88405781735019,
+        28.641566898591435,
+        90.05936722421438
+       ]
+      }
+     ],
+     "real": {
+      "pseudo_F": 15.75700689441922,
+      "p": 0.0001,
+      "R2": 0.04064793943601379,
+      "permdisp_F": 12.521812676678525,
+      "permdisp_p": 0.0001,
+      "baseline": {
+       "shift_random:permanova": 6.0654228907208,
+       "shift_pc1:permanova": 6.100174741122777,
+       "scale:permdisp": 4.856591551180471
+      },
+      "baseline_subtracted": false,
+      "effect_in_dose_units": {
+       "shift_random": 28.681236994807406,
+       "shift_pc1": 1.1672692366383013,
+       "scale": 0.26650395758254997
+      },
+      "effect_how": {
+       "shift_random": "linear in log2(dose) between bracketing doses",
+       "shift_pc1": "linear in log2(dose) between bracketing doses",
+       "scale": "linear in log2(dose) between bracketing doses"
+      },
+      "group_sizes": {
+       "min": 4,
+       "median": 115.5,
+       "max": 2293
+      },
+      "groups": [
+       {
+        "label": 2,
+        "n": 205,
+        "mean_dist_to_centroid": 2.9764453362889394
+       },
+       {
+        "label": 3,
+        "n": 202,
+        "mean_dist_to_centroid": 2.887937802099827
+       },
+       {
+        "label": 4,
+        "n": 41,
+        "mean_dist_to_centroid": 2.868278819574869
+       },
+       {
+        "label": 5,
+        "n": 8,
+        "mean_dist_to_centroid": 2.4638012710777817
+       },
+       {
+        "label": 6,
+        "n": 4,
+        "mean_dist_to_centroid": 1.65775953766897
+       },
+       {
+        "label": 7,
+        "n": 59,
+        "mean_dist_to_centroid": 2.7856162851343833
+       },
+       {
+        "label": 9,
+        "n": 172,
+        "mean_dist_to_centroid": 2.8840335192131157
+       },
+       {
+        "label": 10,
+        "n": 11,
+        "mean_dist_to_centroid": 2.5966562942867983
+       },
+       {
+        "label": 11,
+        "n": 362,
+        "mean_dist_to_centroid": 2.873356198128979
+       },
+       {
+        "label": 12,
+        "n": 2293,
+        "mean_dist_to_centroid": 3.1935302488797532
+       }
+      ],
+      "strata": {
+       "n_strata": 20,
+       "n_single_label_strata": 0,
+       "single_label_strata_calls": 0,
+       "effective_calls": 3357
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -8,6 +8,8 @@ dependencies = [
     "gensim",
     "pytest",
     "pot>=0.9.7.post1",
+    "torch==2.8.*",
+    "torchaudio==2.8.*",
 ]
 
 [tool.pytest.ini_options]
